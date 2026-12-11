@@ -39,7 +39,7 @@
 <link rel="stylesheet" href="./css/style.css?v=20261211c" />
 
 <!-- Skrip (defer, urutan dijaga: logika halaman sebelum Alpine; versi Alpine dipin agar tidak berubah diam-diam) -->
-<script defer src="./js/app.js?v=20261211e"></script>
+<script defer src="./js/app.js?v=20261211g"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/@alpinejs/collapse@3.17.6/dist/cdn.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.17.6/dist/cdn.min.js"></script>
 </head>
@@ -206,6 +206,33 @@
     </div>
   </div>
 </section>
+
+<!-- ================= MODAL VIDEO (muncul otomatis saat beranda dibuka) ================= -->
+<div x-show="videoModal" x-cloak x-transition.opacity.duration.300ms
+     @keydown.escape.window="closeVideo()" @click.self="closeVideo()"
+     class="fixed inset-0 z-[100] grid place-items-center bg-black/85 p-4 backdrop-blur-sm"
+     role="dialog" aria-modal="true" aria-label="Video Papua Peace Marathon">
+  <div class="relative w-full max-w-4xl">
+    <button type="button" @click="closeVideo()" aria-label="Tutup video"
+            class="absolute -top-14 right-0 grid h-11 w-11 place-items-center rounded-full bg-cream/10 text-xl text-cream transition hover:bg-gold hover:text-forest">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+    <div class="relative overflow-hidden rounded-2xl border-4 border-white bg-black shadow-2xl shadow-black/60">
+      <template x-if="videoModal">
+        <iframe x-ref="trailer" class="aspect-video w-full"
+                :src="`https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&mute=${videoStartMuted ? 1 : 0}&playsinline=1&rel=0&enablejsapi=1`"
+                title="Papua Peace Marathon — Video"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen></iframe>
+      </template>
+      <button type="button" x-show="!videoSound" @click="unmuteVideo()"
+              class="absolute bottom-4 left-1/2 inline-flex -translate-x-1/2 items-center gap-2 whitespace-nowrap rounded-full bg-gold px-5 py-2.5 text-[11px] font-bold uppercase tracking-widest text-forest shadow-xl shadow-black/40 transition hover:bg-cream">
+        <i class="fa-solid fa-volume-high"></i> Nyalakan suara
+      </button>
+    </div>
+  </div>
+</div>
 
 </main>
 

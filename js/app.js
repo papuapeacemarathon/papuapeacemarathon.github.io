@@ -37,9 +37,11 @@ function site() {
       { icon: 'fa-facebook-f', label: 'Facebook',         href: 'https://www.facebook.com/p/Papua-Peace-Marathon-61595313266921/' },
     ],
 
-    /* ====== Video trailer di section Tentang ====== */
-    videoId: 'AFrIseUopj0',
+    /* ====== Video di modal yang muncul otomatis saat beranda dibuka ====== */
+    videoId: '9wlQATPmbuI',
     videoSound: false,
+    videoModal: false,
+    videoStartMuted: true,   // dipakai sekali saat iframe dibuat (mengubah src akan memuat ulang video)
 
     scrolled: false,
     floatTimer: true,
@@ -116,9 +118,42 @@ function site() {
       window.addEventListener('scroll', () => this.onScroll(), { passive: true });
       this.observe();
       this.parallax();
+      if (document.body.dataset.page === 'index') setTimeout(() => this.openVideo(), 600);
     },
 
-    /* Trailer diputar otomatis tanpa suara (aturan autoplay browser);
+    /* Browser tidak mengizinkan situs memaksa video bersuara sebelum pengunjung berinteraksi.
+       1) Uji dulu: bila browser mengizinkan autoplay bersuara, video langsung diputar dengan suara.
+       2) Bila tidak, video diputar tanpa suara lalu suara dinyalakan pada sentuhan/klik/tombol pertama. */
+    async openVideo() {
+      let soundAllowed = false;
+      try {
+        const probe = new Audio('data:audio/wav;base64,UklGRkQDAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YSADAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgA==');
+        await probe.play();
+        probe.pause();
+        soundAllowed = true;
+      } catch (e) { /* diblokir browser */ }
+
+      this.videoStartMuted = !soundAllowed;
+      this.videoSound = soundAllowed;
+      this.videoModal = true;
+      document.documentElement.style.overflow = 'hidden';
+
+      if (!soundAllowed) {
+        const onGesture = () => {
+          ['pointerdown', 'touchstart', 'keydown'].forEach(t => window.removeEventListener(t, onGesture, true));
+          if (this.videoModal && !this.videoSound) this.unmuteVideo();
+        };
+        ['pointerdown', 'touchstart', 'keydown'].forEach(t => window.addEventListener(t, onGesture, true));
+      }
+    },
+
+    // Iframe dibuang (x-if) saat modal ditutup, jadi video ikut berhenti.
+    closeVideo() {
+      this.videoModal = false;
+      document.documentElement.style.overflow = '';
+    },
+
+    /* Video diputar otomatis tanpa suara (aturan autoplay browser);
        tombol "Nyalakan suara" mengirim perintah ke pemutar YouTube (butuh enablejsapi=1). */
     unmuteVideo() {
       const frame = this.$refs.trailer;

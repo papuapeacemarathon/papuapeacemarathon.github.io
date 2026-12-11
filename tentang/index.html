@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <!-- HALAMAN INI DIBANGKITKAN OTOMATIS dari _src/ — jangan edit langsung; edit _src/ lalu jalankan: node _src/build.mjs -->
 <title>Tentang — Papua Peace Marathon 2027</title>
-<meta name="description" content="Tentang Papua Peace Marathon 2027 — visi, misi, dan trailer resmi gerakan lari lintas komunitas untuk perdamaian di Papua." />
+<meta name="description" content="Tentang Papua Peace Marathon 2027 — visi dan misi gerakan lari lintas komunitas untuk perdamaian di Papua." />
 <meta property="og:title" content="Tentang — Papua Peace Marathon 2027" />
-<meta property="og:description" content="Tentang Papua Peace Marathon 2027 — visi, misi, dan trailer resmi gerakan lari lintas komunitas untuk perdamaian di Papua." />
+<meta property="og:description" content="Tentang Papua Peace Marathon 2027 — visi dan misi gerakan lari lintas komunitas untuk perdamaian di Papua." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://papuapeacemarathon.com/tentang/" />
 <meta property="og:site_name" content="Papua Peace Marathon 2027" />
@@ -38,7 +38,7 @@
 <link rel="stylesheet" href="../css/style.css?v=20261211c" />
 
 <!-- Skrip (defer, urutan dijaga: logika halaman sebelum Alpine; versi Alpine dipin agar tidak berubah diam-diam) -->
-<script defer src="../js/app.js?v=20261211e"></script>
+<script defer src="../js/app.js?v=20261211g"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/@alpinejs/collapse@3.17.6/dist/cdn.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.17.6/dist/cdn.min.js"></script>
 </head>
@@ -128,35 +128,7 @@
       </template>
     </div>
   </div>
-
-  <!-- video trailer resmi -->
-  <div class="relative mx-auto mt-20 max-w-5xl px-5 md:mt-28">
-    <div class="flex flex-col items-center text-center">
-      <p data-reveal class="text-[11px] font-semibold uppercase tracking-ultra text-emerald2">Official Trailer</p>
-      <h3 data-reveal data-reveal-delay="1" class="display mt-4 text-[clamp(1.75rem,5vw,3.25rem)] text-wine">
-        Lihat <span class="text-emerald2">Papua yang sebenarnya</span>
-      </h3>
-    </div>
-    <div data-reveal data-reveal-delay="2" class="relative mt-8 overflow-hidden rounded-3xl border-4 border-white bg-forest shadow-2xl shadow-forest/30">
-      <iframe x-ref="trailer" class="aspect-video w-full"
-              :src="`https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&mute=1&playsinline=1&loop=1&playlist=${videoId}&rel=0&enablejsapi=1`"
-              title="Papua Peace Marathon | Official Trailer"
-              loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              allowfullscreen></iframe>
-      <button type="button" x-show="!videoSound" @click="unmuteVideo()"
-              class="absolute bottom-4 left-1/2 inline-flex -translate-x-1/2 items-center gap-2 whitespace-nowrap rounded-full bg-gold px-5 py-2.5 text-[11px] font-bold uppercase tracking-widest text-forest shadow-xl shadow-black/40 transition hover:bg-cream">
-        <i class="fa-solid fa-volume-high"></i> Nyalakan suara
-      </button>
-    </div>
-    <p data-reveal class="mt-5 text-center text-sm text-bark/70">
-      <a :href="`https://www.youtube.com/watch?v=${videoId}`" target="_blank" rel="noopener noreferrer" class="font-semibold text-wine hover:text-emerald2">
-        <i class="fa-brands fa-youtube text-flame"></i> Tonton di YouTube
-      </a>
-    </p>
-  </div>
 </section>
-
 
 </main>
 

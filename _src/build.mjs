@@ -38,7 +38,7 @@ const ALL_PAGES = [
     description: 'Papua Peace Marathon 2027 — lari perdamaian lintas komunitas. 5K, 10K, 21K, 42K di Jayapura & Muara Tami, Papua, Sabtu 20 Maret 2027. Info terbaru di Instagram @officialpapuapeacemarathon.' },
   { slug: 'tentang', label: 'Tentang', icon: 'fa-dove', header: true, footer: true,
     lead: 'Visi, misi, dan alasan kami berlari: dari pulau perang menjadi pulau damai. Tonton juga trailer resminya.',
-    description: 'Tentang Papua Peace Marathon 2027 — visi, misi, dan trailer resmi gerakan lari lintas komunitas untuk perdamaian di Papua.' },
+    description: 'Tentang Papua Peace Marathon 2027 — visi dan misi gerakan lari lintas komunitas untuk perdamaian di Papua.' },
   { slug: 'tiket', label: 'Tiket', icon: 'fa-ticket', header: true, footer: true,
     lead: 'Harga Early Bird & Regular untuk 5K, 10K, 21K, dan 42K beserta race pack yang kamu dapatkan.',
     description: 'Harga tiket Papua Peace Marathon 2027: Early Bird mulai Rp179K untuk 100 pendaftar pertama. Lihat harga 5K, 10K, 21K, 42K dan isi race pack.' },
