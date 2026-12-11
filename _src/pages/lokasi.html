@@ -1,0 +1,42 @@
+<!-- ================= LOKASI & PETA ================= -->
+<section id="lokasi" class="relative overflow-hidden bg-pine py-24 md:py-32">
+  <div class="pat pat-green absolute inset-0 opacity-20 mix-blend-luminosity"></div>
+
+  <div class="relative mx-auto max-w-7xl px-5">
+    <div class="flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
+      <div>
+        <p data-reveal class="text-[11px] uppercase tracking-ultra text-gold">06 — Lokasi</p>
+        <h2 data-reveal data-reveal-delay="1" class="display mt-4 text-[clamp(1.9rem,6vw,4rem)] text-cream">Jayapura &amp; Muara Tami</h2>
+      </div>
+      <a data-reveal href="https://www.google.com/maps/search/?api=1&query=Jayapura,+Papua,+Indonesia" target="_blank" rel="noopener"
+         class="inline-flex items-center justify-center gap-2 rounded-full border border-cream/30 px-6 py-3 text-[11px] font-bold uppercase tracking-widest text-cream transition hover:bg-cream hover:text-forest">
+        <i class="fa-solid fa-diamond-turn-right"></i> Buka di Google Maps
+      </a>
+    </div>
+
+    <div data-reveal class="mt-14 overflow-hidden rounded-3xl border border-cream/15 bg-forest/70">
+      <div class="grid md:grid-cols-12">
+        <div class="space-y-7 p-8 md:col-span-4 md:p-10">
+          <template x-for="p in titik" :key="p.label">
+            <div>
+              <p class="text-[10px] font-bold uppercase tracking-widest text-gold" x-text="p.label"></p>
+              <p class="mt-1 font-semibold text-cream" x-text="p.name"></p>
+              <p class="text-sm text-cream/60" x-text="p.desc"></p>
+            </div>
+          </template>
+          <div class="rounded-xl border border-cream/10 bg-emerald2/10 p-4 text-xs text-cream/70">
+            <i class="fa-solid fa-circle-info text-gold"></i>
+            Peta rute resmi dan titik water station dirilis H-30 sebelum acara.
+          </div>
+        </div>
+        <div class="md:col-span-8">
+          <iframe title="Peta lokasi Papua Peace Marathon 2027"
+                  src="https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1sJayapura,+Papua,+Indonesia!6i12"
+                  class="h-[300px] w-full border-0 sm:h-[380px] md:h-full md:min-h-[420px]"
+                  loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+

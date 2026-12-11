@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<!-- HALAMAN INI DIBANGKITKAN OTOMATIS dari _src/ — jangan edit langsung; edit _src/ lalu jalankan: node _src/build.mjs -->
+<title>Kategori — Papua Peace Marathon 2027</title>
+<meta name="description" content="Kategori lomba Papua Peace Marathon 2027 (5K, 10K, 21K, 42K), Cut-Off Time, jadwal pelepasan, dan fasilitas tiap kategori." />
+<meta property="og:title" content="Kategori — Papua Peace Marathon 2027" />
+<meta property="og:description" content="Kategori lomba Papua Peace Marathon 2027 (5K, 10K, 21K, 42K), Cut-Off Time, jadwal pelepasan, dan fasilitas tiap kategori." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://papuapeacemarathon.com/kategori/" />
+<meta property="og:site_name" content="Papua Peace Marathon 2027" />
+<meta property="og:locale" content="id_ID" />
+<meta property="og:image" content="https://papuapeacemarathon.com/img/og-image.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Logo Papua Peace Marathon 2027" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="canonical" href="https://papuapeacemarathon.com/kategori/" />
+<meta name="theme-color" content="#225745" />
+<link rel="icon" type="image/png" sizes="64x64" href="../img/favicon-64.png" />
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<!-- hanya bobot yang dipakai: Barlow Condensed 800 (tegak & miring), Poppins 400/600/700/800 -->
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,800;1,800&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<!-- Tailwind CDN + konfigurasi brand -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="../js/tailwind.config.js?v=20261211"></script>
+
+<!-- Ikon dan gaya kustom -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+<link rel="stylesheet" href="../css/style.css?v=20261211c" />
+
+<!-- Skrip (defer, urutan dijaga: logika halaman sebelum Alpine; versi Alpine dipin agar tidak berubah diam-diam) -->
+<script defer src="../js/app.js?v=20261211e"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/@alpinejs/collapse@3.17.6/dist/cdn.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.17.6/dist/cdn.min.js"></script>
+</head>
+
+<body x-data="site()" data-page="kategori" class="relative pb-20 font-sans antialiased lg:pb-0">
+
+<!-- ================= PROGRESS ================= -->
+<div class="fixed inset-x-0 top-0 z-[90] h-[3px] bg-transparent">
+  <div class="h-full bg-gradient-to-r from-emerald2 via-gold to-wine transition-[width] duration-150" :style="`width:${progress}%`"></div>
+</div>
+
+<!-- ================= NAVBAR ================= -->
+<header class="fixed inset-x-0 top-0 z-[80] transition-all duration-500"
+        :class="(scrolled || 'kategori' !== 'index') ? 'border-b border-cream/10 bg-forest/95 backdrop-blur-xl' : 'bg-transparent'">
+  
+  <nav class="mx-auto flex max-w-7xl items-center justify-center px-5 transition-all duration-500 lg:justify-between"
+       :class="scrolled ? 'py-2' : 'py-4'">
+    <a href="../" class="flex items-center gap-3">
+      <img src="../img/logo-light-sm.webp" alt="Papua Peace Marathon 2027" width="162" height="260"
+           class="w-auto transition-all duration-500 drop-shadow-[0_6px_18px_rgba(25,135,100,.35)]"
+           :class="scrolled ? 'h-12' : 'h-16'">
+      <span class="hidden leading-tight lg:block">
+        <span class="block display text-sm tracking-widest text-cream">Papua Peace Marathon</span>
+        <span class="block text-[10px] tracking-ultra text-gold">2027 · JAYAPURA</span>
+      </span>
+    </a>
+
+    <ul class="hidden items-center gap-8 text-[12px] font-bold uppercase tracking-[0.18em] text-cream/80 lg:flex">
+        <li><a href="../tentang/" class="link-underline transition hover:text-gold">Tentang</a></li>
+        <li><a href="../tiket/" class="link-underline transition hover:text-gold">Tiket</a></li>
+        <li><a href="../kategori/" class="link-underline transition hover:text-gold text-gold" aria-current="page">Kategori</a></li>
+        <li><a href="../faq/" class="link-underline transition hover:text-gold">FAQ</a></li>
+    </ul>
+
+    <a href="../daftar/"
+       class="hidden items-center gap-2 rounded-full bg-gold px-6 py-3 text-xs font-bold uppercase tracking-widest text-forest shadow-lg shadow-gold/20 transition-all duration-300 hover:bg-cream lg:inline-flex">
+      Daftar Sekarang <i class="fa-solid fa-arrow-right text-[10px]"></i>
+    </a>
+  </nav>
+</header>
+
+<main id="konten">
+<div aria-hidden="true" class="h-24 bg-forest"></div>
+<!-- ================= KATEGORI (terang) ================= -->
+<section id="kategori" class="relative overflow-hidden bg-cream py-24 text-forest md:py-36">
+  <div class="pat pat-cream absolute inset-0 opacity-70"></div>
+  <div class="absolute inset-0 bg-cream/85"></div>
+
+  <div class="relative mx-auto max-w-7xl px-5">
+    <div class="text-center">
+      <p data-reveal class="text-[11px] uppercase tracking-ultra text-emerald2">03 — Kategori</p>
+      <h1 data-reveal data-reveal-delay="1" class="display mt-5 text-[clamp(2rem,7vw,4.5rem)] text-wine">
+        Atur Waktu, <span class="text-emerald2">Taklukkan Jarak!</span>
+      </h1>
+      <p data-reveal data-reveal-delay="2" class="mx-auto mt-5 max-w-xl text-bark/75">
+        Kenali <em class="font-semibold">Cut-Off Time</em> (COT) untuk setiap kategori lari
+        <span class="font-semibold text-wine">Papua Peace Marathon 2027</span> — dari langkah pertama keluarga hingga maraton penuh.
+      </p>
+    </div>
+
+    <div class="mt-16 md:mt-20 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+      <template x-for="(c,i) in categories" :key="c.km">
+        <div data-reveal :data-reveal-delay="i"
+             class="group card-hover relative flex flex-col overflow-hidden rounded-3xl border border-bark/10 bg-white/90 p-8 shadow-sm backdrop-blur-sm hover:border-emerald2/60 hover:shadow-xl">
+          <span class="absolute -right-10 -top-10 h-32 w-32 rounded-full bg-emerald2/10 opacity-0 blur-2xl transition-opacity duration-700 group-hover:opacity-100"></span>
+          <div class="relative flex flex-1 flex-col">
+            <span class="inline-flex items-center rounded-full border border-bark/15 px-3 py-1 text-[10px] uppercase tracking-widest text-bark/60" x-text="c.tag"></span>
+            <div class="mt-6 flex items-stretch overflow-hidden rounded-full bg-white shadow-md ring-1 ring-bark/10">
+              <h3 class="display flex items-center gap-2 rounded-full px-5 py-2 text-5xl text-white" :class="c.cls">
+                <i class="fa-solid fa-person-running text-2xl opacity-80"></i><span x-text="c.km"></span>
+              </h3>
+              <p class="flex flex-1 flex-col justify-center px-3 text-center leading-none">
+                <span class="text-[9px] font-bold uppercase tracking-widest text-bark/50">COT</span>
+                <span class="display mt-1 text-2xl text-wine" x-text="c.cot"></span>
+              </p>
+            </div>
+            <p class="mt-5 text-sm leading-relaxed text-bark/75" x-text="c.desc"></p>
+            <ul class="mb-7 mt-6 space-y-2 text-[13px] text-bark/70">
+              <template x-for="p in c.points" :key="p">
+                <li class="flex items-start gap-2"><i class="fa-solid fa-check mt-1 text-[11px] text-emerald2"></i><span x-text="p"></span></li>
+              </template>
+            </ul>
+            <div class="mt-auto flex items-center justify-between border-t border-bark/10 pt-5">
+              <span class="text-[10px] uppercase tracking-widest text-bark/50">Pelepasan</span>
+              <span class="display text-lg text-emerald2" x-text="c.start"></span>
+            </div>
+          </div>
+        </div>
+      </template>
+    </div>
+
+    <div data-reveal class="mt-14 flex flex-col items-center gap-4">
+      <div class="flex w-full flex-col justify-center gap-3 sm:w-auto sm:flex-row">
+        <a :href="registerUrl" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center justify-center gap-3 rounded-full bg-wine px-8 py-4 text-xs font-bold uppercase tracking-widest text-cream shadow-lg shadow-wine/25 transition hover:bg-emerald2">
+          Daftar Sekarang <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+        </a>
+        <a href="../tiket/"
+           class="inline-flex items-center justify-center gap-3 rounded-full border border-bark/20 px-8 py-4 text-xs font-bold uppercase tracking-widest text-wine transition hover:bg-wine hover:text-cream">
+          <i class="fa-solid fa-ticket"></i> Lihat Harga Tiket
+        </a>
+      </div>
+      <p class="text-xs text-bark/60">Pendaftaran resmi: <a :href="registerUrl" target="_blank" rel="noopener noreferrer" class="font-semibold text-wine hover:text-emerald2" x-text="registerLabel"></a></p>
+    </div>
+  </div>
+</section>
+
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer id="kontak" class="relative bg-forest">
+  <div>
+    <div class="mx-auto flex max-w-7xl flex-col items-center gap-3 px-5 py-6 text-center text-[11px] uppercase tracking-widest text-cream/45">
+      <a href="https://nokensoft.com" target="_blank" rel="noopener noreferrer"
+         class="group flex items-center gap-2.5 rounded-full border border-cream/15 px-4 py-2 transition hover:border-gold/50 hover:text-cream/80">
+        <img src="../img/logo-nokensoft.webp" alt="Nokensoft" width="20" height="20" loading="lazy" class="h-5 w-auto opacity-80 transition group-hover:opacity-100">
+        <span class="normal-case tracking-normal">Powered by <span class="font-semibold text-gold">Nokensoft.com</span></span>
+      </a>
+    </div>
+  </div>
+</footer>
+
+
+<!-- back to top -->
+<button @click="window.scrollTo({top:0,behavior:'smooth'})" x-show="scrolled" x-cloak x-transition
+        class="fixed bottom-[5.25rem] right-4 z-[70] grid h-12 w-12 place-items-center rounded-full bg-emerald2 text-forest shadow-xl shadow-black/30 transition hover:bg-gold lg:bottom-6 lg:right-6">
+  <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<!-- ================= NAVIGASI BAWAH (MOBILE) ================= -->
+<nav class="fixed inset-x-0 bottom-0 z-[80] border-t border-cream/10 bg-forest/95 backdrop-blur-xl lg:hidden">
+  <div class="grid grid-cols-5 items-end px-1 pb-[max(0.4rem,env(safe-area-inset-bottom))] pt-2 text-[9px] font-bold uppercase tracking-widest text-cream/60">
+    <a href="../" class="flex flex-col items-center gap-1 py-1.5 transition hover:text-gold">
+      <i class="fa-solid fa-house text-base"></i> Beranda
+    </a>
+    <a href="../tiket/" class="flex flex-col items-center gap-1 py-1.5 transition hover:text-gold">
+      <i class="fa-solid fa-tags text-base"></i> Harga
+    </a>
+    <a href="../daftar/" class="-mt-7 flex flex-col items-center gap-1 text-gold">
+      <span class="grid h-14 w-14 place-items-center rounded-full bg-gold text-forest shadow-lg shadow-gold/30 ring-4 ring-forest">
+        <i class="fa-solid fa-ticket text-lg"></i>
+      </span>
+      Daftar
+    </a>
+    <a href="../kategori/" class="flex flex-col items-center gap-1 py-1.5 transition hover:text-gold text-gold">
+      <i class="fa-solid fa-person-running text-base"></i> Kategori
+    </a>
+    <a href="../faq/" class="flex flex-col items-center gap-1 py-1.5 transition hover:text-gold">
+      <i class="fa-solid fa-circle-question text-base"></i> FAQ
+    </a>
+  </div>
+</nav>
+
+</body>
+</html>

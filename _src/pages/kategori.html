@@ -1,0 +1,64 @@
+<!-- ================= KATEGORI (terang) ================= -->
+<section id="kategori" class="relative overflow-hidden bg-cream py-24 text-forest md:py-36">
+  <div class="pat pat-cream absolute inset-0 opacity-70"></div>
+  <div class="absolute inset-0 bg-cream/85"></div>
+
+  <div class="relative mx-auto max-w-7xl px-5">
+    <div class="text-center">
+      <p data-reveal class="text-[11px] uppercase tracking-ultra text-emerald2">03 — Kategori</p>
+      <h2 data-reveal data-reveal-delay="1" class="display mt-5 text-[clamp(2rem,7vw,4.5rem)] text-wine">
+        Atur Waktu, <span class="text-emerald2">Taklukkan Jarak!</span>
+      </h2>
+      <p data-reveal data-reveal-delay="2" class="mx-auto mt-5 max-w-xl text-bark/75">
+        Kenali <em class="font-semibold">Cut-Off Time</em> (COT) untuk setiap kategori lari
+        <span class="font-semibold text-wine">Papua Peace Marathon 2027</span> — dari langkah pertama keluarga hingga maraton penuh.
+      </p>
+    </div>
+
+    <div class="mt-16 md:mt-20 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+      <template x-for="(c,i) in categories" :key="c.km">
+        <div data-reveal :data-reveal-delay="i"
+             class="group card-hover relative flex flex-col overflow-hidden rounded-3xl border border-bark/10 bg-white/90 p-8 shadow-sm backdrop-blur-sm hover:border-emerald2/60 hover:shadow-xl">
+          <span class="absolute -right-10 -top-10 h-32 w-32 rounded-full bg-emerald2/10 opacity-0 blur-2xl transition-opacity duration-700 group-hover:opacity-100"></span>
+          <div class="relative flex flex-1 flex-col">
+            <span class="inline-flex items-center rounded-full border border-bark/15 px-3 py-1 text-[10px] uppercase tracking-widest text-bark/60" x-text="c.tag"></span>
+            <div class="mt-6 flex items-stretch overflow-hidden rounded-full bg-white shadow-md ring-1 ring-bark/10">
+              <h3 class="display flex items-center gap-2 rounded-full px-5 py-2 text-5xl text-white" :class="c.cls">
+                <i class="fa-solid fa-person-running text-2xl opacity-80"></i><span x-text="c.km"></span>
+              </h3>
+              <p class="flex flex-1 flex-col justify-center px-3 text-center leading-none">
+                <span class="text-[9px] font-bold uppercase tracking-widest text-bark/50">COT</span>
+                <span class="display mt-1 text-2xl text-wine" x-text="c.cot"></span>
+              </p>
+            </div>
+            <p class="mt-5 text-sm leading-relaxed text-bark/75" x-text="c.desc"></p>
+            <ul class="mb-7 mt-6 space-y-2 text-[13px] text-bark/70">
+              <template x-for="p in c.points" :key="p">
+                <li class="flex items-start gap-2"><i class="fa-solid fa-check mt-1 text-[11px] text-emerald2"></i><span x-text="p"></span></li>
+              </template>
+            </ul>
+            <div class="mt-auto flex items-center justify-between border-t border-bark/10 pt-5">
+              <span class="text-[10px] uppercase tracking-widest text-bark/50">Pelepasan</span>
+              <span class="display text-lg text-emerald2" x-text="c.start"></span>
+            </div>
+          </div>
+        </div>
+      </template>
+    </div>
+
+    <div data-reveal class="mt-14 flex flex-col items-center gap-4">
+      <div class="flex w-full flex-col justify-center gap-3 sm:w-auto sm:flex-row">
+        <a :href="registerUrl" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center justify-center gap-3 rounded-full bg-wine px-8 py-4 text-xs font-bold uppercase tracking-widest text-cream shadow-lg shadow-wine/25 transition hover:bg-emerald2">
+          Daftar Sekarang <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+        </a>
+        <a href="{{root}}tiket/"
+           class="inline-flex items-center justify-center gap-3 rounded-full border border-bark/20 px-8 py-4 text-xs font-bold uppercase tracking-widest text-wine transition hover:bg-wine hover:text-cream">
+          <i class="fa-solid fa-ticket"></i> Lihat Harga Tiket
+        </a>
+      </div>
+      <p class="text-xs text-bark/60">Pendaftaran resmi: <a :href="registerUrl" target="_blank" rel="noopener noreferrer" class="font-semibold text-wine hover:text-emerald2" x-text="registerLabel"></a></p>
+    </div>
+  </div>
+</section>
+

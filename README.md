@@ -42,3 +42,21 @@ Di sinilah pesan acara tidak berhenti di garis finis. Peserta, penonton, relawan
 # TODOS 
 - referensi website: https://biakpacifichalfmarathon.com/ (analisa dan tiru gaya desain paralax, pewarnaan, tata letak, jenis font)
 - buatkan landing page khusus untuk "Papua Peace Run 2027" terdiri dari index.html gunakan tailwind css, alpine js, font awesome icons
+
+# STRUKTUR HALAMAN (multi-page, URL tanpa .html)
+
+| URL | Sumber isi |
+|---|---|
+| `/` | `_src/pages/index.html` (hero, info, kutipan, CTA) |
+| `/tentang/` `/tiket/` `/kategori/` `/faq/` `/daftar/` | `_src/pages/<slug>.html` |
+
+- Disembunyikan sementara (sumber tetap ada): `rute`, `dampak`, `kampung`, `lokasi` — hapus `hidden: true` di `PAGES` untuk menampilkan lagi.
+- Fitur on/off di `FEATURES` (build.mjs): `floatingCountdown` (hitung mundur mengambang) saat ini `false`.
+
+- `index.html` di akar dan `<slug>/index.html` **dibangkitkan otomatis** — jangan diedit langsung.
+- Edit di `_src/` lalu jalankan: `node _src/build.mjs` (tanpa dependensi, cukup Node.js).
+- `_src/layout.html` = head, navbar, footer, widget mengambang (dipakai semua halaman).
+- `_src/partials/*.html` = potongan yang dipakai ulang lewat `{{> nama}}`.
+- Judul, deskripsi SEO, ikon, dan urutan menu tiap halaman diatur di array `PAGES` dalam `_src/build.mjs`.
+- Build juga menulis `sitemap.xml` (dan `robots.txt` bila belum ada).
+- Pratinjau lokal pakai server statis (mis. VS Code Live Server), karena tautan `tiket/` di `file://` membuka daftar folder.

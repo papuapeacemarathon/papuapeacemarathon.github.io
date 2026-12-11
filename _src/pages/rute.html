@@ -1,0 +1,43 @@
+<!-- ================= RUTE (gelap) ================= -->
+<section id="rute" class="relative overflow-hidden bg-pine py-24 md:py-36">
+  <div data-parallax="0.12" class="pat pat-green absolute inset-x-0 -top-24 -bottom-24 opacity-25 mix-blend-luminosity"></div>
+
+  <div class="relative mx-auto max-w-7xl px-5">
+    <div class="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+      <div>
+        <p data-reveal class="text-[11px] uppercase tracking-ultra text-gold">02 — Pengalaman</p>
+        <h2 data-reveal data-reveal-delay="1" class="display mt-5 text-[clamp(2rem,7vw,4.5rem)] text-cream">
+          Satu Lintasan,<br><span class="stroke-cream">Tiga Perjumpaan</span>
+        </h2>
+      </div>
+      <p data-reveal data-reveal-delay="2" class="max-w-sm leading-relaxed text-cream/65">
+        Rute membentang dari jantung kota Jayapura, menyusuri Teluk Youtefa, hingga lanskap terbuka Muara Tami.
+      </p>
+    </div>
+
+    <div class="mt-16 md:mt-20 space-y-5">
+      <template x-for="(s,i) in stages" :key="i">
+        <article data-reveal class="group card-hover relative overflow-hidden rounded-3xl border border-cream/10 bg-forest/70 hover:border-gold/60">
+          <div class="absolute inset-y-0 left-0 w-1.5 bg-gradient-to-b from-emerald2 via-gold to-wine opacity-70 transition group-hover:opacity-100"></div>
+          <div class="relative grid items-center gap-6 p-8 md:grid-cols-12 md:px-12 md:py-10">
+            <div class="md:col-span-2">
+              <span class="display text-5xl text-cream/10 transition-colors duration-500 group-hover:text-gold md:text-6xl" x-text="s.no"></span>
+            </div>
+            <div class="md:col-span-6">
+              <h3 class="display text-2xl text-cream md:text-3xl" x-text="s.title"></h3>
+              <p class="mt-3 leading-relaxed text-cream/70" x-text="s.desc"></p>
+            </div>
+            <div class="flex md:col-span-4 md:justify-end">
+              <div class="flex flex-wrap gap-2">
+                <template x-for="t in s.tags" :key="t">
+                  <span class="rounded-full border border-gold/30 bg-gold/10 px-4 py-1.5 text-[11px] uppercase tracking-widest text-gold" x-text="t"></span>
+                </template>
+              </div>
+            </div>
+          </div>
+        </article>
+      </template>
+    </div>
+  </div>
+</section>
+

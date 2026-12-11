@@ -1,0 +1,43 @@
+<!-- ================= KAMPUNG PERDAMAIAN (terang) ================= -->
+<section id="kampung" class="relative overflow-hidden bg-cream py-24 text-forest md:py-36">
+  <div class="pat pat-cream absolute inset-0 opacity-60"></div>
+  <div class="absolute inset-0 bg-cream/85"></div>
+
+  <div class="relative mx-auto grid max-w-7xl items-center gap-14 px-5 lg:grid-cols-2 lg:gap-20">
+    <div>
+      <p data-reveal class="text-[11px] uppercase tracking-ultra text-emerald2">05 — Setelah Garis Finis</p>
+      <h2 data-reveal data-reveal-delay="1" class="display mt-5 text-[clamp(2rem,7vw,4.5rem)] text-wine">
+        Kampung<br><span class="text-emerald2">Perdamaian</span>
+      </h2>
+      <p data-reveal data-reveal-delay="2" class="mt-7 leading-relaxed text-bark/80">
+        Di <span class="font-semibold text-wine">Vtekya Restaurant</span>, perlombaan berlanjut menjadi perjumpaan.
+        Stan mitra dan UMKM lokal, komunitas lari, kegiatan PeaceGen, area foto, musik, serta ruang bagi peserta
+        dan penonton untuk saling mengenal.
+      </p>
+      <p data-reveal data-reveal-delay="3" class="mt-5 leading-relaxed text-bark/80">
+        Di sinilah pesan acara tidak berhenti di garis finis.
+      </p>
+
+      <div data-reveal data-reveal-delay="3" class="mt-9 flex flex-wrap gap-3">
+        <template x-for="v in ['Stan UMKM','PeaceGen','Musik Langsung','Sudut Foto','Komunitas Lari','Kuliner Papua']" :key="v">
+          <span class="rounded-full border border-emerald2/30 bg-emerald2/10 px-5 py-2 text-xs uppercase tracking-widest text-emerald2" x-text="v"></span>
+        </template>
+      </div>
+    </div>
+
+    <div data-reveal data-reveal-delay="2" class="relative overflow-hidden rounded-3xl border border-bark/10 bg-white/90 p-8 shadow-sm md:p-12">
+      <h3 class="display text-xl tracking-widest text-wine">Susunan Acara Hari-H</h3>
+      <ol class="mt-8 space-y-7 border-l border-bark/15 pl-7">
+        <template x-for="(r,i) in rundown" :key="i">
+          <li class="relative">
+            <span class="absolute -left-[34px] top-1 grid h-4 w-4 place-items-center rounded-full border-2 border-gold bg-white"></span>
+            <p class="display text-sm tracking-widest text-emerald2" x-text="r.time"></p>
+            <p class="mt-1 font-semibold text-wine" x-text="r.title"></p>
+            <p class="mt-1 text-sm text-bark/70" x-text="r.desc"></p>
+          </li>
+        </template>
+      </ol>
+    </div>
+  </div>
+</section>
+

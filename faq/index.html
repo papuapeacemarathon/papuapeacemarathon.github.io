@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<!-- HALAMAN INI DIBANGKITKAN OTOMATIS dari _src/ — jangan edit langsung; edit _src/ lalu jalankan: node _src/build.mjs -->
+<title>FAQ — Papua Peace Marathon 2027</title>
+<meta name="description" content="Pertanyaan umum (FAQ) Papua Peace Marathon 2027 — jadwal, pendaftaran, harga tiket, race pack, COT, dan relawan." />
+<meta property="og:title" content="FAQ — Papua Peace Marathon 2027" />
+<meta property="og:description" content="Pertanyaan umum (FAQ) Papua Peace Marathon 2027 — jadwal, pendaftaran, harga tiket, race pack, COT, dan relawan." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://papuapeacemarathon.com/faq/" />
+<meta property="og:site_name" content="Papua Peace Marathon 2027" />
+<meta property="og:locale" content="id_ID" />
+<meta property="og:image" content="https://papuapeacemarathon.com/img/og-image.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Logo Papua Peace Marathon 2027" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="canonical" href="https://papuapeacemarathon.com/faq/" />
+<meta name="theme-color" content="#225745" />
+<link rel="icon" type="image/png" sizes="64x64" href="../img/favicon-64.png" />
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<!-- hanya bobot yang dipakai: Barlow Condensed 800 (tegak & miring), Poppins 400/600/700/800 -->
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,800;1,800&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<!-- Tailwind CDN + konfigurasi brand -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="../js/tailwind.config.js?v=20261211"></script>
+
+<!-- Ikon dan gaya kustom -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+<link rel="stylesheet" href="../css/style.css?v=20261211c" />
+
+<!-- Skrip (defer, urutan dijaga: logika halaman sebelum Alpine; versi Alpine dipin agar tidak berubah diam-diam) -->
+<script defer src="../js/app.js?v=20261211e"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/@alpinejs/collapse@3.17.6/dist/cdn.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.17.6/dist/cdn.min.js"></script>
+</head>
+
+<body x-data="site()" data-page="faq" class="relative pb-20 font-sans antialiased lg:pb-0">
+
+<!-- ================= PROGRESS ================= -->
+<div class="fixed inset-x-0 top-0 z-[90] h-[3px] bg-transparent">
+  <div class="h-full bg-gradient-to-r from-emerald2 via-gold to-wine transition-[width] duration-150" :style="`width:${progress}%`"></div>
+</div>
+
+<!-- ================= NAVBAR ================= -->
+<header class="fixed inset-x-0 top-0 z-[80] transition-all duration-500"
+        :class="(scrolled || 'faq' !== 'index') ? 'border-b border-cream/10 bg-forest/95 backdrop-blur-xl' : 'bg-transparent'">
+  
+  <nav class="mx-auto flex max-w-7xl items-center justify-center px-5 transition-all duration-500 lg:justify-between"
+       :class="scrolled ? 'py-2' : 'py-4'">
+    <a href="../" class="flex items-center gap-3">
+      <img src="../img/logo-light-sm.webp" alt="Papua Peace Marathon 2027" width="162" height="260"
+           class="w-auto transition-all duration-500 drop-shadow-[0_6px_18px_rgba(25,135,100,.35)]"
+           :class="scrolled ? 'h-12' : 'h-16'">
+      <span class="hidden leading-tight lg:block">
+        <span class="block display text-sm tracking-widest text-cream">Papua Peace Marathon</span>
+        <span class="block text-[10px] tracking-ultra text-gold">2027 · JAYAPURA</span>
+      </span>
+    </a>
+
+    <ul class="hidden items-center gap-8 text-[12px] font-bold uppercase tracking-[0.18em] text-cream/80 lg:flex">
+        <li><a href="../tentang/" class="link-underline transition hover:text-gold">Tentang</a></li>
+        <li><a href="../tiket/" class="link-underline transition hover:text-gold">Tiket</a></li>
+        <li><a href="../kategori/" class="link-underline transition hover:text-gold">Kategori</a></li>
+        <li><a href="../faq/" class="link-underline transition hover:text-gold text-gold" aria-current="page">FAQ</a></li>
+    </ul>
+
+    <a href="../daftar/"
+       class="hidden items-center gap-2 rounded-full bg-gold px-6 py-3 text-xs font-bold uppercase tracking-widest text-forest shadow-lg shadow-gold/20 transition-all duration-300 hover:bg-cream lg:inline-flex">
+      Daftar Sekarang <i class="fa-solid fa-arrow-right text-[10px]"></i>
+    </a>
+  </nav>
+</header>
+
+<main id="konten">
+<div aria-hidden="true" class="h-24 bg-forest"></div>
+<!-- ================= FAQ (terang) ================= -->
+<section id="faq" class="relative overflow-hidden bg-cream py-24 text-forest md:py-36">
+  <div class="pat pat-cream absolute inset-0 opacity-60"></div>
+  <div class="absolute inset-0 bg-cream/85"></div>
+
+  <div class="relative mx-auto max-w-4xl px-5">
+    <div class="text-center">
+      <p data-reveal class="text-[11px] uppercase tracking-ultra text-emerald2">08 — FAQ</p>
+      <h1 data-reveal data-reveal-delay="1" class="display mt-5 text-[clamp(1.9rem,6vw,4rem)] text-wine">Pertanyaan Umum</h1>
+    </div>
+
+    <div class="mt-14 divide-y divide-bark/15 border-y border-bark/15" x-data="{ open: 0 }">
+      <template x-for="(f,i) in faqs" :key="i">
+        <div data-reveal>
+          <button type="button" @click="open === i ? open = null : open = i" :aria-expanded="open === i" class="group flex w-full items-center justify-between gap-6 py-6 text-left">
+            <span class="display text-lg text-wine transition group-hover:text-emerald2 md:text-xl" x-text="f.q"></span>
+            <span class="grid h-9 w-9 shrink-0 place-items-center rounded-full border border-bark/20 text-emerald2 transition-transform duration-300"
+                  :class="open === i && 'rotate-45 border-gold bg-gold text-forest'">
+              <i class="fa-solid fa-plus text-xs"></i>
+            </span>
+          </button>
+          <div x-show="open === i" x-collapse x-cloak>
+            <p class="pb-7 pr-12 leading-relaxed text-bark/80" x-text="f.a"></p>
+          </div>
+        </div>
+      </template>
+    </div>
+  </div>
+</section>
+
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer id="kontak" class="relative bg-forest">
+  <div>
+    <div class="mx-auto flex max-w-7xl flex-col items-center gap-3 px-5 py-6 text-center text-[11px] uppercase tracking-widest text-cream/45">
+      <a href="https://nokensoft.com" target="_blank" rel="noopener noreferrer"
+         class="group flex items-center gap-2.5 rounded-full border border-cream/15 px-4 py-2 transition hover:border-gold/50 hover:text-cream/80">
+        <img src="../img/logo-nokensoft.webp" alt="Nokensoft" width="20" height="20" loading="lazy" class="h-5 w-auto opacity-80 transition group-hover:opacity-100">
+        <span class="normal-case tracking-normal">Powered by <span class="font-semibold text-gold">Nokensoft.com</span></span>
+      </a>
+    </div>
+  </div>
+</footer>
+
+
+<!-- back to top -->
+<button @click="window.scrollTo({top:0,behavior:'smooth'})" x-show="scrolled" x-cloak x-transition
+        class="fixed bottom-[5.25rem] right-4 z-[70] grid h-12 w-12 place-items-center rounded-full bg-emerald2 text-forest shadow-xl shadow-black/30 transition hover:bg-gold lg:bottom-6 lg:right-6">
+  <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<!-- ================= NAVIGASI BAWAH (MOBILE) ================= -->
+<nav class="fixed inset-x-0 bottom-0 z-[80] border-t border-cream/10 bg-forest/95 backdrop-blur-xl lg:hidden">
+  <div class="grid grid-cols-5 items-end px-1 pb-[max(0.4rem,env(safe-area-inset-bottom))] pt-2 text-[9px] font-bold uppercase tracking-widest text-cream/60">
+    <a href="../" class="flex flex-col items-center gap-1 py-1.5 transition hover:text-gold">
+      <i class="fa-solid fa-house text-base"></i> Beranda
+    </a>
+    <a href="../tiket/" class="flex flex-col items-center gap-1 py-1.5 transition hover:text-gold">
+      <i class="fa-solid fa-tags text-base"></i> Harga
+    </a>
+    <a href="../daftar/" class="-mt-7 flex flex-col items-center gap-1 text-gold">
+      <span class="grid h-14 w-14 place-items-center rounded-full bg-gold text-forest shadow-lg shadow-gold/30 ring-4 ring-forest">
+        <i class="fa-solid fa-ticket text-lg"></i>
+      </span>
+      Daftar
+    </a>
+    <a href="../kategori/" class="flex flex-col items-center gap-1 py-1.5 transition hover:text-gold">
+      <i class="fa-solid fa-person-running text-base"></i> Kategori
+    </a>
+    <a href="../faq/" class="flex flex-col items-center gap-1 py-1.5 transition hover:text-gold text-gold">
+      <i class="fa-solid fa-circle-question text-base"></i> FAQ
+    </a>
+  </div>
+</nav>
+
+</body>
+</html>

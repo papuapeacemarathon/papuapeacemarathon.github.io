@@ -1,25 +1,27 @@
-/* ====== Konfigurasi Tailwind CDN — palet brand Papua Peace ======
+/* ====== Konfigurasi Tailwind CDN — palet brand Papua Peace Marathon ======
+   Warna diambil dari poster resmi pendaftaran (Early Bird, Regular, COT, "Satu Hati Satu Papua").
    Dimuat tepat setelah https://cdn.tailwindcss.com */
 tailwind.config = {
   theme: {
     extend: {
       colors: {
-        forest:   '#0E2A21',   // hijau tergelap — dasar
-        pine:     '#123A2C',   // hijau tua
-        jungle:   '#1A4A38',   // hijau tua brand (lockup)
-        emerald2: '#2E8B6E',   // hijau brand (teks PEACE)
-        moss:     '#26735B',
-        gold:     '#FFC800',   // kuning logo (teks MARATHON)
-        amber2:   '#DEB43C',   // emas pola bg1
-        wine:     '#6E2140',   // maroon brand
-        wine2:    '#8A2C50',
-        cream:    '#F3EBD8',   // krem brand
-        sand:     '#DCCFA8',
+        forest:   '#163F31',   // hijau tergelap — dasar
+        pine:     '#1C4C3B',   // hijau tua
+        jungle:   '#225745',   // hijau latar poster
+        emerald2: '#198764',   // hijau brand (pil 21K)
+        moss:     '#237C60',
+        gold:     '#F8C21C',   // kuning judul poster
+        amber2:   '#F2A900',   // emas gelap (ujung gradasi judul)
+        wine:     '#942949',   // maroon poster
+        wine2:    '#B0335A',
+        flame:    '#E8353F',   // merah lencana "Kuota Terbatas" & Jembatan Youtefa
+        cream:    '#F6EBD8',   // krem poster
+        sand:     '#E6D7B8',
         bark:     '#3A2F21',
       },
       fontFamily: {
-        display: ['Anton', 'Impact', 'sans-serif'],
-        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+        display: ['"Barlow Condensed"', 'Impact', 'sans-serif'],
+        sans: ['Poppins', 'system-ui', 'sans-serif'],
       },
       letterSpacing: { ultra: '0.35em' },
     },

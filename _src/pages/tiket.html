@@ -1,0 +1,98 @@
+<!-- ================= TIKET (gaya poster: hijau = Early Bird, maroon = Regular) ================= -->
+<section id="tiket" class="relative overflow-hidden py-24 transition-colors duration-700 md:py-32"
+         :class="tab === 'early' ? 'bg-jungle' : 'bg-wine'">
+  <div class="pat absolute inset-0 opacity-25 mix-blend-luminosity transition-opacity duration-700"
+       :class="tab === 'early' ? 'pat-green' : 'pat-maroon'"></div>
+  <div class="absolute inset-0 bg-gradient-to-b from-black/10 via-transparent to-black/25"></div>
+  <!-- lengkung Jembatan Youtefa merah -->
+  <svg class="absolute -right-24 top-10 hidden w-[44rem] opacity-25 lg:block" viewBox="0 0 800 300" fill="none" stroke="#E8353F" stroke-width="14" aria-hidden="true">
+    <path d="M20 290 Q400 -80 780 290" /><path d="M120 290 Q400 40 680 290" stroke-width="8" />
+  </svg>
+
+  <div class="relative mx-auto max-w-7xl px-5">
+    <div class="relative text-center">
+      <p data-reveal class="display text-[clamp(1.5rem,4vw,2.75rem)] text-cream">Open Registration</p>
+      <h2 data-reveal data-reveal-delay="1" class="display text-shadow-poster text-[clamp(3.25rem,11vw,8rem)]">
+        <span class="gold-text" x-text="phases[tab].label"></span>
+      </h2>
+
+      <!-- pilih fase tiket -->
+      <div data-reveal data-reveal-delay="2" class="mx-auto mt-6 inline-grid grid-cols-2 gap-1 rounded-full border border-cream/20 bg-black/20 p-1" role="tablist" aria-label="Pilih fase tiket">
+        <template x-for="k in ['early','regular']" :key="k">
+          <button type="button" role="tab" :aria-selected="tab === k" @click="tab = k"
+                  :class="tab === k ? 'bg-gold text-forest' : 'text-cream/75 hover:text-cream'"
+                  class="rounded-full px-5 py-2 text-[11px] font-bold uppercase tracking-widest transition sm:px-7">
+            <span x-text="phases[k].label"></span>
+            <span x-show="k === ticketPhase" class="ml-1 hidden rounded-full bg-flame px-2 py-0.5 text-[9px] text-white sm:inline">Berlaku</span>
+          </button>
+        </template>
+      </div>
+
+      <div class="badge-burst wobble absolute right-0 top-0 hidden h-32 w-32 place-items-center text-center text-white shadow-xl md:grid lg:h-36 lg:w-36" aria-hidden="true">
+        <span class="display display-upright text-2xl leading-[.95] lg:text-[1.7rem]">Kuota<br>Terbatas</span>
+      </div>
+    </div>
+
+    <!-- kartu harga -->
+    <div data-reveal class="mx-auto mt-12 max-w-6xl">
+      <div class="relative z-10 mx-auto -mb-5 w-fit rounded-t-2xl border border-b-0 border-cream/25 px-6 py-3 text-center text-xs font-bold uppercase tracking-[0.12em] text-cream shadow-lg sm:px-10 sm:text-base"
+           :class="tab === 'early' ? 'bg-forest' : 'bg-wine2'" x-text="phases[tab].note"></div>
+      <div class="overflow-hidden rounded-3xl border border-cream/25 shadow-2xl shadow-black/40 transition-colors duration-700"
+           :class="tab === 'early' ? 'bg-wine' : 'bg-forest'">
+        <div class="grid grid-cols-2 lg:grid-cols-4">
+          <template x-for="(t,i) in tickets" :key="t.km">
+            <div class="flex flex-col border-cream/20 px-4 pb-7 pt-10 sm:px-7"
+                 :class="[i % 2 ? 'border-l' : '', i < 2 ? 'border-b lg:border-b-0' : '', i === 2 ? 'lg:border-l' : '']">
+              <h3 class="display display-upright text-[clamp(2.75rem,6vw,4rem)] text-cream" x-text="t.km"></h3>
+              <p class="mt-2 text-cream/80">
+                <span class="align-top text-[10px] font-semibold">Rp</span>
+                <span class="display display-upright text-2xl line-through decoration-flame decoration-[3px]" x-text="t[tab].normal"></span>
+              </p>
+              <p class="mt-2 inline-flex w-fit items-start gap-1 rounded-full px-4 py-1.5 text-white shadow-lg ring-2 ring-white/70" :class="t.cls">
+                <span class="mt-1 text-[10px] font-semibold">Rp</span>
+                <span class="display display-upright text-[clamp(1.75rem,3.6vw,2.4rem)] leading-none" x-text="t[tab].price"></span>
+              </p>
+              <ul class="mt-5 space-y-1.5 text-[12px] leading-snug text-cream/90 sm:text-[13px]">
+                <template x-for="p in t.perks" :key="p">
+                  <li class="flex items-start gap-2"><i class="fa-solid fa-circle-check mt-[3px] text-[10px] text-gold"></i><span x-text="p"></span></li>
+                </template>
+              </ul>
+              <p class="mt-auto pt-5 text-[10px] font-semibold uppercase tracking-widest text-cream/55">
+                <i class="fa-solid fa-stopwatch text-gold"></i> COT <span x-text="t.cot"></span>
+              </p>
+            </div>
+          </template>
+        </div>
+      </div>
+
+      <!-- daftar + QR -->
+      <div class="mt-8 grid items-center gap-6 lg:grid-cols-[1fr_auto]">
+        <div class="flex flex-col items-stretch gap-3 rounded-full sm:flex-row sm:items-center sm:rounded-full sm:bg-cream sm:p-2 sm:shadow-xl">
+          <a :href="registerUrl" target="_blank" rel="noopener noreferrer"
+             class="display inline-flex items-center justify-center gap-3 rounded-full px-8 py-4 text-xl text-cream shadow-lg transition hover:brightness-110 sm:text-2xl"
+             :class="tab === 'early' ? 'bg-jungle' : 'bg-wine'">
+            Daftar Sekarang! <i class="fa-solid fa-arrow-up-right-from-square text-base"></i>
+          </a>
+          <a :href="registerUrl" target="_blank" rel="noopener noreferrer"
+             class="rounded-full bg-cream px-6 py-3 text-center text-xl font-extrabold text-forest transition hover:text-wine sm:flex-1 sm:bg-transparent sm:text-3xl"
+             x-text="registerLabel"></a>
+        </div>
+
+        <div class="mx-auto flex items-center gap-4 rounded-3xl bg-cream p-3 pr-6 text-forest shadow-xl lg:mx-0">
+          <img src="{{root}}img/qr-daftar.svg" alt="QR code pendaftaran Papua Peace Marathon 2027 — bit.ly/EarlyBirdPPM" width="112" height="112" loading="lazy" class="h-28 w-28 rounded-xl">
+          <div>
+            <p class="display display-upright text-2xl leading-none">Pindai<br>untuk daftar</p>
+            <a href="{{root}}img/qr-daftar.png" download="QR-Pendaftaran-Papua-Peace-Marathon-2027.png"
+               class="mt-3 inline-flex items-center gap-2 rounded-full border border-forest/25 px-3 py-1.5 text-[10px] font-bold uppercase tracking-widest transition hover:bg-forest hover:text-cream">
+              <i class="fa-solid fa-download"></i> Unduh QR
+            </a>
+          </div>
+        </div>
+      </div>
+      <p class="mt-6 text-center text-xs text-cream/60">
+        Harga dalam Rupiah per peserta. Harga Early Bird berlaku untuk 100 pendaftar pertama, selanjutnya harga Regular.
+      </p>
+    </div>
+  </div>
+</section>
+

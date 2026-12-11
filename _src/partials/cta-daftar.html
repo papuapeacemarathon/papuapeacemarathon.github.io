@@ -1,0 +1,44 @@
+<!-- ================= CTA REGISTER ================= -->
+<section id="daftar" class="relative overflow-hidden py-28 md:py-40">
+  <div class="absolute inset-0 bg-wine"></div>
+  <div data-parallax="0.22" class="pat pat-maroon absolute inset-x-0 -top-28 -bottom-28 opacity-80"></div>
+  <div class="absolute inset-0 bg-gradient-to-b from-forest/60 via-transparent to-forest/80"></div>
+  <svg data-parallax="0.08" class="absolute bottom-0 w-full text-forest" viewBox="0 0 1440 200" preserveAspectRatio="none" fill="currentColor" aria-hidden="true">
+    <path d="M0 140 L240 80 L520 150 L760 90 L1040 160 L1440 100 L1440 200 L0 200 Z"/>
+  </svg>
+
+  <div class="relative z-10 mx-auto max-w-4xl px-5 text-center">
+    <img data-reveal src="{{root}}img/logo-light-sm.webp" alt="" width="162" height="260" loading="lazy" class="mx-auto h-24 w-auto drop-shadow-[0_18px_40px_rgba(0,0,0,.5)] md:h-32">
+    <h2 data-reveal data-reveal-delay="1" class="display mt-10 text-[clamp(2rem,6.5vw,4.75rem)] text-cream">
+      Perdamaian<br><span class="gold-text">Garis Finis Kita Bersama</span>
+    </h2>
+    <p data-reveal data-reveal-delay="2" class="mt-6 text-cream/80">
+      5K · 10K · 21K · 42K — Jayapura &amp; Muara Tami, Papua · Sabtu, 20 Maret 2027
+    </p>
+
+    <div data-reveal data-reveal-delay="3" class="mx-auto mt-10 flex max-w-2xl flex-col items-center gap-6 rounded-[2rem] border border-cream/20 bg-forest/60 p-6 backdrop-blur sm:flex-row sm:p-7 sm:text-left">
+      <div class="shrink-0 rounded-2xl bg-white p-2 shadow-xl">
+        <img src="{{root}}img/qr-daftar.svg" alt="QR code pendaftaran Papua Peace Marathon 2027 — bit.ly/EarlyBirdPPM" width="160" height="160" loading="lazy" class="h-40 w-40">
+      </div>
+      <div class="flex-1">
+        <p class="text-[11px] font-bold uppercase tracking-[0.25em] text-gold">Pendaftaran sudah dibuka</p>
+        <p class="display mt-2 text-3xl text-cream sm:text-4xl">Pindai QR atau klik</p>
+        <a :href="registerUrl" target="_blank" rel="noopener noreferrer" class="mt-1 block text-xl font-extrabold text-gold hover:text-cream sm:text-2xl" x-text="registerLabel"></a>
+        <div class="mt-5 flex flex-col gap-3 sm:flex-row">
+          <a :href="registerUrl" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center justify-center gap-3 rounded-full bg-gold px-7 py-3.5 text-xs font-bold uppercase tracking-widest text-forest shadow-xl shadow-gold/25 transition hover:bg-cream">
+            Daftar Sekarang <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+          </a>
+          <a href="{{root}}img/qr-daftar.png" download="QR-Pendaftaran-Papua-Peace-Marathon-2027.png"
+             class="inline-flex items-center justify-center gap-2 rounded-full border border-cream/30 px-6 py-3.5 text-xs font-bold uppercase tracking-widest text-cream transition hover:bg-cream hover:text-forest">
+            <i class="fa-solid fa-download"></i> Unduh QR
+          </a>
+        </div>
+      </div>
+    </div>
+    <p data-reveal data-reveal-delay="4" class="mt-6 text-xs text-cream/60">
+      Early Bird khusus 100 pendaftar pertama · Kuota terbatas · 1.000 pelari
+    </p>
+  </div>
+</section>
+

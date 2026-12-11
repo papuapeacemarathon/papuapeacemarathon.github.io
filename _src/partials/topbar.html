@@ -1,0 +1,16 @@
+<!-- teks berjalan (hanya di beranda) -->
+  <div class="relative overflow-hidden border-b border-forest/20 bg-gold py-2">
+    <div class="pat pat-gold absolute inset-0 opacity-60"></div>
+    <div class="marquee relative items-center text-forest">
+      <template x-for="i in 2" :key="i">
+        <div class="flex items-center gap-8 pr-8">
+          <template x-for="w in ['Satu Hati Satu Papua','5K','Sabtu · 20 Maret 2027','10K','Jayapura & Muara Tami','21K','Info terbaru: @officialpapuapeacemarathon','42K','Pendaftaran Dibuka']" :key="w">
+            <span class="flex items-center gap-8">
+              <span class="display whitespace-nowrap text-sm sm:text-base" x-text="w"></span>
+              <i class="fa-solid fa-shoe-prints text-[10px] text-wine"></i>
+            </span>
+          </template>
+        </div>
+      </template>
+    </div>
+  </div>

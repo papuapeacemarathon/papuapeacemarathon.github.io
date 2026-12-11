@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /_src/
+Disallow: /backup/
+Disallow: /_reports/
+
+Sitemap: https://papuapeacemarathon.com/sitemap.xml
