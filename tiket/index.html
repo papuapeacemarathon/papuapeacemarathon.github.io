@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <!-- HALAMAN INI DIBANGKITKAN OTOMATIS dari _src/ — jangan edit langsung; edit _src/ lalu jalankan: node _src/build.mjs -->
 <title>Tiket — Papua Peace Marathon 2027</title>
-<meta name="description" content="Harga tiket Papua Peace Marathon 2027: Early Bird mulai Rp179K untuk 100 pendaftar pertama. Lihat harga 5K, 10K, 21K, 42K dan isi race pack." />
+<meta name="description" content="Harga tiket Papua Peace Marathon 2027: Early Bird sudah habis, tiket Regular mulai Rp199K. Lihat harga 5K, 10K, 21K, 42K dan isi race pack." />
 <meta property="og:title" content="Tiket — Papua Peace Marathon 2027" />
-<meta property="og:description" content="Harga tiket Papua Peace Marathon 2027: Early Bird mulai Rp179K untuk 100 pendaftar pertama. Lihat harga 5K, 10K, 21K, 42K dan isi race pack." />
+<meta property="og:description" content="Harga tiket Papua Peace Marathon 2027: Early Bird sudah habis, tiket Regular mulai Rp199K. Lihat harga 5K, 10K, 21K, 42K dan isi race pack." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://papuapeacemarathon.com/tiket/" />
 <meta property="og:site_name" content="Papua Peace Marathon 2027" />
@@ -82,7 +82,7 @@
 
 <main id="konten">
 <div aria-hidden="true" class="h-24 bg-forest"></div>
-<!-- ================= TIKET (gaya poster: hijau = Early Bird, maroon = Regular) ================= -->
+<!-- ================= TIKET (gaya poster: maroon = Regular; Early Bird sudah habis) ================= -->
 <section id="tiket" class="relative overflow-hidden py-24 transition-colors duration-700 md:py-32"
          :class="tab === 'early' ? 'bg-jungle' : 'bg-wine'">
   <div class="pat absolute inset-0 opacity-25 mix-blend-luminosity transition-opacity duration-700"
@@ -100,17 +100,11 @@
         <span class="gold-text" x-text="phases[tab].label"></span>
       </h1>
 
-      <!-- pilih fase tiket -->
-      <div data-reveal data-reveal-delay="2" class="mx-auto mt-6 inline-grid grid-cols-2 gap-1 rounded-full border border-cream/20 bg-black/20 p-1" role="tablist" aria-label="Pilih fase tiket">
-        <template x-for="k in ['early','regular']" :key="k">
-          <button type="button" role="tab" :aria-selected="tab === k" @click="tab = k"
-                  :class="tab === k ? 'bg-gold text-forest' : 'text-cream/75 hover:text-cream'"
-                  class="rounded-full px-5 py-2 text-[11px] font-bold uppercase tracking-widest transition sm:px-7">
-            <span x-text="phases[k].label"></span>
-            <span x-show="k === ticketPhase" class="ml-1 hidden rounded-full bg-flame px-2 py-0.5 text-[9px] text-white sm:inline">Berlaku</span>
-          </button>
-        </template>
-      </div>
+      <!-- Early Bird sudah habis: kini hanya tiket Regular -->
+      <p data-reveal data-reveal-delay="2" class="mx-auto mt-6 inline-flex items-center gap-2 rounded-full border border-cream/20 bg-black/20 px-5 py-2 text-[11px] font-bold uppercase tracking-widest text-cream/80">
+        <span class="line-through decoration-flame decoration-2">Early Bird</span> Sold Out
+        <span class="rounded-full bg-flame px-2 py-0.5 text-[9px] text-white">Regular Berlaku</span>
+      </p>
 
       <div class="badge-burst wobble absolute right-0 top-0 hidden h-32 w-32 place-items-center text-center text-white shadow-xl md:grid lg:h-36 lg:w-36" aria-hidden="true">
         <span class="display display-upright text-2xl leading-[.95] lg:text-[1.7rem]">Kuota<br>Terbatas</span>
@@ -174,7 +168,7 @@
         </div>
       </div>
       <p class="mt-6 text-center text-xs text-cream/60">
-        Harga dalam Rupiah per peserta. Harga Early Bird berlaku untuk 100 pendaftar pertama, selanjutnya harga Regular.
+        Harga dalam Rupiah per peserta. Kuota Early Bird sudah habis; kini berlaku harga Regular.
       </p>
     </div>
   </div>
@@ -187,6 +181,10 @@
 <footer id="kontak" class="relative bg-forest">
   <div>
     <div class="mx-auto flex max-w-7xl flex-col items-center gap-3 px-5 py-6 text-center text-[11px] uppercase tracking-widest text-cream/45">
+      <a href="https://wa.me/6282353944890" target="_blank" rel="noopener noreferrer"
+         class="flex items-center gap-2 normal-case tracking-normal text-sm text-cream/80 transition hover:text-gold">
+        <i class="fa-brands fa-whatsapp text-base text-emerald2"></i> Kontak WhatsApp: <span class="font-semibold">+62 823-5394-4890</span>
+      </a>
       <a href="https://nokensoft.com" target="_blank" rel="noopener noreferrer"
          class="group flex items-center gap-2.5 rounded-full border border-cream/15 px-4 py-2 transition hover:border-gold/50 hover:text-cream/80">
         <img src="../img/logo-nokensoft.webp" alt="Nokensoft" width="20" height="20" loading="lazy" class="h-5 w-auto opacity-80 transition group-hover:opacity-100">

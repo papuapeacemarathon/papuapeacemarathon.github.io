@@ -40,8 +40,8 @@ const ALL_PAGES = [
     lead: 'Visi, misi, dan alasan kami berlari: dari pulau perang menjadi pulau damai. Tonton juga trailer resminya.',
     description: 'Tentang Papua Peace Marathon 2027 — visi dan misi gerakan lari lintas komunitas untuk perdamaian di Papua.' },
   { slug: 'tiket', label: 'Tiket', icon: 'fa-ticket', header: true, footer: true,
-    lead: 'Harga Early Bird & Regular untuk 5K, 10K, 21K, dan 42K beserta race pack yang kamu dapatkan.',
-    description: 'Harga tiket Papua Peace Marathon 2027: Early Bird mulai Rp179K untuk 100 pendaftar pertama. Lihat harga 5K, 10K, 21K, 42K dan isi race pack.' },
+    lead: 'Harga tiket Regular untuk 5K, 10K, 21K, dan 42K beserta race pack yang kamu dapatkan.',
+    description: 'Harga tiket Papua Peace Marathon 2027: Early Bird sudah habis, tiket Regular mulai Rp199K. Lihat harga 5K, 10K, 21K, 42K dan isi race pack.' },
   { slug: 'rute', hidden: true, label: 'Rute', icon: 'fa-route', header: true, footer: true,
     lead: 'Satu lintasan, tiga perjumpaan: jantung Jayapura, Teluk Youtefa, hingga Muara Tami.',
     description: 'Pengalaman rute Papua Peace Marathon 2027 — dari pusat kota Jayapura, Teluk & Jembatan Youtefa, hingga Muara Tami.' },
@@ -62,7 +62,7 @@ const ALL_PAGES = [
     description: 'Pertanyaan umum (FAQ) Papua Peace Marathon 2027 — jadwal, pendaftaran, harga tiket, race pack, COT, dan relawan.' },
   { slug: 'daftar', label: 'Daftar', icon: 'fa-pen-to-square',
     lead: 'Pindai QR code atau klik tautan resmi untuk mendaftar sekarang.',
-    description: 'Daftar Papua Peace Marathon 2027 — pindai QR code atau buka bit.ly/EarlyBirdPPM. Early Bird khusus 100 pendaftar pertama.' },
+    description: 'Daftar Papua Peace Marathon 2027 — pindai QR code atau buka bit.ly/EarlyBirdPPM. Tiket Regular kini berlaku, kuota terbatas.' },
 ];
 const PAGES = ALL_PAGES.filter((p) => !p.hidden);
 

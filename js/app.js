@@ -11,9 +11,9 @@ function site() {
     registerLabel: 'bit.ly/EarlyBirdPPM',
 
     /* ====== Tiket (sesuai poster) ======
-       ticketPhase: 'early' saat Early Bird masih berjalan, ganti ke 'regular' bila kuota 100 pendaftar pertama habis. */
-    ticketPhase: 'early',
-    tab: 'early',
+       ticketPhase: 'regular' — kuota Early Bird (100 pendaftar pertama) sudah habis, kini hanya tiket Regular. */
+    ticketPhase: 'regular',
+    tab: 'regular',
     phases: {
       early:   { label: 'Early Bird',     note: 'Khusus 100 pendaftar pertama' },
       regular: { label: 'Regular Tiket',  note: 'Jang tunggu lama, amankan tiketnya!' },
@@ -28,6 +28,10 @@ function site() {
       { km: '42K', cls: 'cat-42k', cot: '7 Jam',   early: { normal: '650K', price: '585K' }, regular: { normal: '700K', price: '650K' },
         perks: ['Exclusive Event T-Shirt', 'Finisher Medal', 'Exclusive Participant Bag', 'Finisher Jersey', 'E-Certificate'] },
     ],
+
+    /* ====== Kontak WhatsApp panitia ====== */
+    waNumber: '+62 823-5394-4890',
+    waUrl: 'https://wa.me/6282353944890',
 
     socials: [
       { icon: 'fa-instagram',  label: 'Instagram',        href: 'https://www.instagram.com/officialpapuapeacemarathon/' },
@@ -102,7 +106,8 @@ function site() {
     faqs: [
       { q: 'Kapan dan di mana acara berlangsung?', a: 'Sabtu, 20 Maret 2027 di Jayapura dan Muara Tami, Papua. Garis finis dan acara penutup berlangsung di Vtekya Restaurant — Kampung Perdamaian.' },
       { q: 'Bagaimana cara mendaftar?', a: 'Pendaftaran sudah dibuka! Klik tombol Daftar Sekarang, buka bit.ly/EarlyBirdPPM, atau pindai QR code pendaftaran di halaman ini. Pilih kategori, isi data peserta, lalu selesaikan pembayaran.' },
-      { q: 'Berapa harga tiketnya?', a: 'Early Bird (khusus 100 pendaftar pertama): 5K Rp179K · 10K Rp359K · 21K Rp449K · 42K Rp585K. Regular: 5K Rp199K · 10K Rp399K · 21K Rp499K · 42K Rp650K. Kuota terbatas.' },
+      { q: 'Ke mana saya bisa bertanya?', a: 'Hubungi panitia lewat WhatsApp di +62 823-5394-4890 (wa.me/6282353944890).' },
+      { q: 'Berapa harga tiketnya?', a: 'Kuota Early Bird sudah habis. Harga tiket Regular: 5K Rp199K · 10K Rp399K · 21K Rp499K · 42K Rp650K. Kuota terbatas.' },
       { q: 'Apa saja yang didapat peserta?', a: 'Semua kategori mendapat Exclusive Event T-Shirt, Finisher Medal, Exclusive Participant Bag, dan E-Certificate. Kategori 21K dan 42K juga mendapat Finisher Jersey.' },
       { q: 'Berapa batas waktu (Cut-Off Time) tiap kategori?', a: '5K: 1,5 jam · 10K: 2,5 jam · 21K: 4 jam · 42K: 7 jam. Atur waktu, taklukkan jarak!' },
       { q: 'Kategori apa saja yang tersedia?', a: 'Tersedia empat kategori: 5K, 10K, 21K (setengah maraton), dan 42K (maraton penuh), terbuka untuk pelari dari berbagai tingkat kemampuan.' },
