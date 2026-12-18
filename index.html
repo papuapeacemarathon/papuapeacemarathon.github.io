@@ -165,15 +165,6 @@
           <a href="https://www.instagram.com/officialpapuapeacemarathon/" target="_blank" rel="noopener noreferrer" class="font-semibold text-gold hover:text-cream">@officialpapuapeacemarathon</a>
         </p>
 
-        <div data-reveal data-reveal-delay="4" class="mt-8 flex flex-wrap items-center gap-3">
-          <span class="mr-1 text-[10px] font-bold uppercase tracking-[0.2em] text-cream/50">Ikuti kami</span>
-          <template x-for="s in socials" :key="s.icon">
-            <a :href="s.href" target="_blank" rel="noopener noreferrer" :aria-label="'Ikuti kami di ' + s.label" :title="s.label"
-               class="grid h-11 w-11 place-items-center rounded-full border border-cream/20 text-cream/70 transition hover:border-gold hover:bg-gold hover:text-forest">
-              <i class="fa-brands" :class="s.icon"></i>
-            </a>
-          </template>
-        </div>
 
       </div>
 
@@ -244,6 +235,15 @@
          class="flex items-center gap-2 normal-case tracking-normal text-sm text-cream/80 transition hover:text-gold">
         <i class="fa-brands fa-whatsapp text-base text-emerald2"></i> Kontak WhatsApp: <span class="font-semibold">+62 823-5394-4890</span>
       </a>
+      <!-- media sosial (sama di semua halaman, di atas "Powered by") -->
+      <div class="flex flex-wrap items-center justify-center gap-3">
+        <template x-for="s in socials" :key="s.icon">
+          <a :href="s.href" target="_blank" rel="noopener noreferrer" :aria-label="'Ikuti kami di ' + s.label" :title="s.label"
+             class="grid h-10 w-10 place-items-center rounded-full border border-cream/20 text-sm text-cream/70 transition hover:border-gold hover:bg-gold hover:text-forest">
+            <i class="fa-brands" :class="s.icon"></i>
+          </a>
+        </template>
+      </div>
       <a href="https://nokensoft.com" target="_blank" rel="noopener noreferrer"
          class="group flex items-center gap-2.5 rounded-full border border-cream/15 px-4 py-2 transition hover:border-gold/50 hover:text-cream/80">
         <img src="./img/logo-nokensoft.webp" alt="Nokensoft" width="20" height="20" loading="lazy" class="h-5 w-auto opacity-80 transition group-hover:opacity-100">

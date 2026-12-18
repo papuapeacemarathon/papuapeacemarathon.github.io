@@ -65,15 +65,6 @@
           <a href="https://www.instagram.com/officialpapuapeacemarathon/" target="_blank" rel="noopener noreferrer" class="font-semibold text-gold hover:text-cream">@officialpapuapeacemarathon</a>
         </p>
 
-        <div data-reveal data-reveal-delay="4" class="mt-8 flex flex-wrap items-center gap-3">
-          <span class="mr-1 text-[10px] font-bold uppercase tracking-[0.2em] text-cream/50">Ikuti kami</span>
-          <template x-for="s in socials" :key="s.icon">
-            <a :href="s.href" target="_blank" rel="noopener noreferrer" :aria-label="'Ikuti kami di ' + s.label" :title="s.label"
-               class="grid h-11 w-11 place-items-center rounded-full border border-cream/20 text-cream/70 transition hover:border-gold hover:bg-gold hover:text-forest">
-              <i class="fa-brands" :class="s.icon"></i>
-            </a>
-          </template>
-        </div>
 
       </div>
 
